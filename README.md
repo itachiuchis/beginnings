@@ -1,0 +1,2 @@
+# beginnings
+Starting code journey
